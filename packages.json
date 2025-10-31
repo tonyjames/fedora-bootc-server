@@ -1,0 +1,18 @@
+{
+  "packages": [
+    "bash-completion",
+    "cockpit",
+    "cockpit-machines",
+    "cockpit-networkmanager",
+    "cockpit-podman",
+    "cockpit-selinux",
+    "cockpit-storaged",
+    "distrobox",
+    "firewalld",
+    "guestfs-tools",
+    "libvirt",
+    "man-db",
+    "tuned",
+    "wget"
+  ]
+}
