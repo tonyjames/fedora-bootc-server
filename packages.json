@@ -12,6 +12,7 @@
     "guestfs-tools",
     "libvirt",
     "man-db",
+    "tmux",
     "tuned",
     "wget"
   ]
